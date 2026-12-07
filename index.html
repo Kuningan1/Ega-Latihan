@@ -6,11 +6,16 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- GOOGLE FONT -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
+    <!-- AOS CSS LIBRARY -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+ 
     <style>
+
         /* PENGATURAN DASAR */
         * {
             box-sizing: border-box;
@@ -135,7 +140,7 @@
                 font-size: 14px;
             }
 
-            /* Header */
+            /* HEADER */
             .kepala {
                 padding: 25px 15px;
             }
@@ -148,7 +153,7 @@
                 font-size: 13px;
             }
 
-            /* Menu menjadi fleksibel */
+            /* MENU */
             .menu ul {
                 display: flex;
                 flex-wrap: wrap;
@@ -163,7 +168,7 @@
                 font-size: 13px;
             }
 
-            /* Sidebar menjadi satu kolom */
+            /* SIDEBAR */
             .samping {
                 width: auto;
                 float: none;
@@ -177,7 +182,7 @@
                 object-fit: cover;
             }
 
-            /* Konten berada di bawah sidebar */
+            /* KONTEN */
             .tengah {
                 width: auto;
                 margin: 15px;
@@ -185,22 +190,9 @@
                 min-height: auto;
             }
 
-            /* Footer */
+            /* FOOTER */
             .kaki {
                 padding: 15px;
-            }
-        }
-
-        /* TAMPILAN LAPTOP */
-        body {
-            background-color: aqua;
-            transition: background-color 0.5s ease;
-        }
-
-        /* TAMPILAN HP */
-        @media screen and (max-width: 576px) {
-            body {
-                background-color: lightblue;
             }
         }
 
@@ -209,11 +201,13 @@
 
 <body>
 
+    <!-- HEADER -->
     <div class="kepala">
         <h1>Halo, Saya Ega Muhammad Fajarudin</h1>
         <p>Mahasiswa Pendidikan Teknologi Informasi dan Komunikasi</p>
     </div>
 
+    <!-- MENU NAVIGASI -->
     <div class="menu">
         <ul>
             <li><a href="#">Beranda</a></li>
@@ -224,7 +218,10 @@
         </ul>
     </div>
 
-    <div class="samping">
+    <!-- SIDEBAR / PROFIL -->
+    <!-- AOS HANYA DIGUNAKAN DI BAGIAN INI -->
+    <div class="samping" data-aos="fade-up">
+
         <h3>Tentang Penulis</h3>
 
         <img src="WIN_20240425_10_23_16_Pro.jpg"
@@ -232,12 +229,14 @@
 
         <p>
             Saya saat ini sedang berkuliah di Universitas Muhammadiyah Kuningan dan
-            keseharian saya berkuliah sambil bekerja. Tentunya saya juga aktif
-            di organisasi seperti himpunan dan organisasi eksternal.
+            keseharian saya berkuliah kalo mau tau lebih lanjut cek intagram saya!
         </p>
+
     </div>
 
+    <!-- KONTEN UTAMA -->
     <div class="tengah">
+
         <h3>Konten</h3>
         <p>Selamat datang di web saya.</p>
 
@@ -256,12 +255,47 @@
                 Ohmaygaat
             </a>
         </p>
+
     </div>
 
+    <!-- FOOTER -->
     <div class="kaki">
-        <h3>Terima Kasih</h3>
+        <h3>Terimakasih</h3>
         <p>&copy; 2026 Latihan Web Ega</p>
     </div>
+<script>alert('hey')</script>
+
+    <!-- JAVASCRIPT LIBRARY AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- JAVASCRIPT LIBRARY DARKMODE -->
+    <script src="https://cdn.jsdelivr.net/npm/darkmode-js@1.5.7/lib/darkmode-js.min.js"></script>
+
+    <script>
+        // INISIALISASI AOS
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+
+        // INISIALISASI DARK MODE
+        const options = {
+            bottom: '25px',
+            right: '25px',
+            left: 'unset',
+            time: '0.5s',
+            label: '',
+            saveInCookies: true,
+            autoMatchOsTheme: false
+        };
+
+        const darkmode = new Darkmode(options);
+
+        // MENAMPILKAN TOMBOL DARK MODE
+        darkmode.showWidget();
+
+    </script>
 
 </body>
 </html>
